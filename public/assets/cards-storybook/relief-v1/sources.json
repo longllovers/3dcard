@@ -1,0 +1,33 @@
+{
+  "generator": "Original art-directed scalar depth and tangent-normal bake; original color artwork unchanged",
+  "createdAt": "2026-12-06",
+  "cards": [
+    {
+      "id": "moonbay-post",
+      "width": 512,
+      "height": 684,
+      "depthMin": 0.023529411764705882,
+      "depthMax": 0.9490196078431372,
+      "scale": 0.22,
+      "bytes": 41375
+    },
+    {
+      "id": "snow-harbor",
+      "width": 512,
+      "height": 684,
+      "depthMin": 0.023529411764705882,
+      "depthMax": 0.9764705882352941,
+      "scale": 0.22,
+      "bytes": 41646
+    },
+    {
+      "id": "starlit-mailtrain",
+      "width": 512,
+      "height": 684,
+      "depthMin": 0.023529411764705882,
+      "depthMax": 0.9686274509803922,
+      "scale": 0.22,
+      "bytes": 44060
+    }
+  ]
+}

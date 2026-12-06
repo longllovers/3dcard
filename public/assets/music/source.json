@@ -1,0 +1,16 @@
+{
+  "title": "星夜来信",
+  "generator": "Dreamina CLI / SeedMusic 1.0 Preview",
+  "generatedDate": "2026-12-04",
+  "file": "starlight-letter-v1.mp3",
+  "sha256": "5faa4f35cd78c46a3fefffff09fae122a101cc73cbad3044cd768cd4c597608a",
+  "bytes": 988958,
+  "durationSeconds": 61.779592,
+  "format": "MP3 / 44100Hz / stereo / 128kbps",
+  "processing": {
+    "gainDb": -5.7,
+    "fadeInSeconds": 0.35,
+    "fadeOutStartSeconds": 59.6,
+    "fadeOutSeconds": 2.2
+  }
+}

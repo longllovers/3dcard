@@ -1,0 +1,106 @@
+{
+  "collection": "复古绘本",
+  "version": 1,
+  "createdAt": "2026-12-05",
+  "generator": "Built-in image_gen",
+  "reference": {
+    "url": "https://www.xiaohongshu.com/discovery/item/6b06bdae000000002a024aad",
+    "title": "圣诞贺卡从月球寄给你",
+    "role": "Visual mood reference only; no downloaded artwork used."
+  },
+  "design": "New character poses and original lake post office, harbor lighthouse and mail train compositions. No creator logo, portrait, lettering or extracted video assets.",
+  "stickers": [
+    {
+      "id": "storybook-lantern-bear",
+      "name": "提灯小熊",
+      "src": "/assets/stickers/storybook-v1/lantern-bear.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/lantern-bear-thumb.webp"
+    },
+    {
+      "id": "storybook-cocoa-kitten",
+      "name": "可可毛衣猫",
+      "src": "/assets/stickers/storybook-v1/cocoa-kitten.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/cocoa-kitten-thumb.webp"
+    },
+    {
+      "id": "storybook-letter-owl",
+      "name": "信使猫头鹰",
+      "src": "/assets/stickers/storybook-v1/letter-owl.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/letter-owl-thumb.webp"
+    },
+    {
+      "id": "storybook-star-mouse",
+      "name": "抱星小鼠",
+      "src": "/assets/stickers/storybook-v1/star-mouse.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/star-mouse-thumb.webp"
+    },
+    {
+      "id": "storybook-parcel-hedgehog",
+      "name": "礼物小刺猬",
+      "src": "/assets/stickers/storybook-v1/parcel-hedgehog.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/parcel-hedgehog-thumb.webp"
+    },
+    {
+      "id": "storybook-postman-fox",
+      "name": "邮差小狐狸",
+      "src": "/assets/stickers/storybook-v1/postman-fox.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/postman-fox-thumb.webp"
+    },
+    {
+      "id": "storybook-letter-santa",
+      "name": "寄信圣诞老人",
+      "src": "/assets/stickers/storybook-v1/letter-santa.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/letter-santa-thumb.webp"
+    },
+    {
+      "id": "storybook-ribbon-fir",
+      "name": "红结小松树",
+      "src": "/assets/stickers/storybook-v1/ribbon-fir.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/ribbon-fir-thumb.webp"
+    },
+    {
+      "id": "storybook-gingham-bells",
+      "name": "格纹双金铃",
+      "src": "/assets/stickers/storybook-v1/gingham-bells.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/gingham-bells-thumb.webp"
+    },
+    {
+      "id": "storybook-moon-letter",
+      "name": "月亮来信",
+      "src": "/assets/stickers/storybook-v1/moon-letter.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/moon-letter-thumb.webp"
+    },
+    {
+      "id": "storybook-snow-mailbox",
+      "name": "雪顶红邮筒",
+      "src": "/assets/stickers/storybook-v1/snow-mailbox.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/snow-mailbox-thumb.webp"
+    },
+    {
+      "id": "storybook-painted-rockinghorse",
+      "name": "彩绘小木马",
+      "src": "/assets/stickers/storybook-v1/painted-rockinghorse.webp",
+      "thumbnail": "/assets/stickers/storybook-v1/painted-rockinghorse-thumb.webp"
+    }
+  ],
+  "covers": [
+    {
+      "id": "moonbay-post",
+      "name": "月湾邮局",
+      "src": "/assets/cards-storybook/v1/moonbay-post/cover.webp",
+      "thumbnail": "/assets/cards-storybook/v1/moonbay-post/thumbnail.webp"
+    },
+    {
+      "id": "snow-harbor",
+      "name": "雪港灯塔",
+      "src": "/assets/cards-storybook/v1/snow-harbor/cover.webp",
+      "thumbnail": "/assets/cards-storybook/v1/snow-harbor/thumbnail.webp"
+    },
+    {
+      "id": "starlit-mailtrain",
+      "name": "星野邮列车",
+      "src": "/assets/cards-storybook/v1/starlit-mailtrain/cover.webp",
+      "thumbnail": "/assets/cards-storybook/v1/starlit-mailtrain/thumbnail.webp"
+    }
+  ]
+}

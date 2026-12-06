@@ -1,0 +1,33 @@
+{
+  "collection": "冬日复古绘本·第二辑",
+  "version": 2,
+  "createdAt": "2026-12-05",
+  "generator": "Built-in image_gen",
+  "references": "User supplied four-cover screenshot and existing Moonbay Post artwork, used as style references for new compositions.",
+  "assets": [
+    {
+      "id": "snowy-bakery",
+      "name": "雪巷面包房",
+      "src": "/assets/cards-storybook/v2/snowy-bakery/cover.webp",
+      "thumbnail": "/assets/cards-storybook/v2/snowy-bakery/thumbnail.webp",
+      "coverBytes": 543048,
+      "thumbnailBytes": 32508
+    },
+    {
+      "id": "pine-glasshouse",
+      "name": "松林玻璃屋",
+      "src": "/assets/cards-storybook/v2/pine-glasshouse/cover.webp",
+      "thumbnail": "/assets/cards-storybook/v2/pine-glasshouse/thumbnail.webp",
+      "coverBytes": 537310,
+      "thumbnailBytes": 31138
+    },
+    {
+      "id": "winter-clockshop",
+      "name": "冬夜钟表铺",
+      "src": "/assets/cards-storybook/v2/winter-clockshop/cover.webp",
+      "thumbnail": "/assets/cards-storybook/v2/winter-clockshop/thumbnail.webp",
+      "coverBytes": 491618,
+      "thumbnailBytes": 28554
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "createdAt": "2026-12-05",
+  "materials": [
+    {
+      "id": "cloud-white",
+      "base": [
+        248,
+        246,
+        240
+      ],
+      "albedo": "cloud-white-albedo.webp",
+      "normal": "cloud-white-normal.webp",
+      "generator": "Original deterministic procedural PBR bake",
+      "size": [
+        512,
+        512
+      ],
+      "seed": 711
+    },
+    {
+      "id": "mist-blue",
+      "base": [
+        216,
+        232,
+        244
+      ],
+      "albedo": "mist-blue-albedo-v2.webp",
+      "normal": "mist-blue-normal.webp",
+      "generator": "Original deterministic procedural PBR bake",
+      "size": [
+        512,
+        512
+      ],
+      "seed": 712
+    }
+  ]
+}
